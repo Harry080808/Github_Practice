@@ -4,3 +4,4 @@ adding more content to file one
 in file1-2025
 
 This is another change I am making
+Array is the variable to store multiple values
